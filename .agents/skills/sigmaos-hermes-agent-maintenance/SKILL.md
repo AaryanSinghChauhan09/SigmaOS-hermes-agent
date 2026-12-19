@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hermes-agent-maintenance
-description: Maintain SigmaOS-hermes-agent (system): Hermes AI agent integration for SigmaOS
+description: "Maintain SigmaOS-hermes-agent (system): Hermes AI agent integration for SigmaOS"
 ---
 
 # SigmaOS-hermes-agent Maintenance & Parity Skill
