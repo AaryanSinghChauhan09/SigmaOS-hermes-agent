@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-hermes-agent
 - **Description:** Hermes AI agent integration for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~391 LOC
+- **Implementation:** Rust — 2 source file(s), ~391 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
